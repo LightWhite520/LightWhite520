@@ -267,19 +267,20 @@
             </section>
             <section class="column">
                 <h3 class="field">Most used languages</h3>
-                <small>estimation from 2.86mb of code in 239 edited files across 57 commits</small>
+                <small>estimation from 3.46mb of code in 428 edited files across 63 commits</small>
                 <svg class="bar" xmlns="http://www.w3.org/2000/svg" width="920" height="8">
                     <mask id="languages-bar">
                         <rect x="0" y="0" width="920" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="395.5790120410332" height="8" fill="#A97BFF"/>
-                    <rect mask="url(#languages-bar)" x="395.5790120410332" y="0" width="269.8875465198846" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="665.4665585609177" y="0" width="147.12420242633618" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="812.5907609872539" y="0" width="86.70389936093387" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="899.2946603481878" y="0" width="9.76658223003359" height="8" fill="#384d54"/>
-                    <rect mask="url(#languages-bar)" x="909.0612425782214" y="0" width="9.006753251985437" height="8" fill="#ededed"/>
-                    <rect mask="url(#languages-bar)" x="918.0679958302068" y="0" width="1.9320041697931725" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="699.7826270704786" height="8" fill="#A97BFF"/>
+                    <rect mask="url(#languages-bar)" x="699.7826270704786" y="0" width="93.12433510056923" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="792.9069621710478" y="0" width="78.10012911800453" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="871.0070912890524" y="0" width="25.090397176308738" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="896.097488465361" y="0" width="16.279128059994697" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="912.3766165253558" y="0" width="2.8262561316479013" height="8" fill="#384d54"/>
+                    <rect mask="url(#languages-bar)" x="915.2028726570036" y="0" width="2.606376622354611" height="8" fill="#ededed"/>
+                    <rect mask="url(#languages-bar)" x="917.8092492793583" y="0" width="2.1907507206416845" height="8" fill="#b07219"/>
                 </svg>
                 <div class="field center horizontal-wrap fill-width">
                     <div class="field center no-wrap language">
@@ -290,21 +291,27 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                        </svg>
-                        Shell
-                    </div>
-                    <div class="field center no-wrap language">
-                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#3572A5" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         Python
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        Shell
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                             <path fill="#f1e05a" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
                         JavaScript
+                    </div>
+                    <div class="field center no-wrap language">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                            <path fill="#012456" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                        </svg>
+                        PowerShell
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -320,9 +327,9 @@
                     </div>
                     <div class="field center no-wrap language">
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                            <path fill="#427819" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                            <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                         </svg>
-                        Makefile
+                        Java
                     </div>
                 </div>
                 <div class="row footnote warning">
@@ -2348,7 +2355,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 8 Dec 2026, 09:22:50 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 9 Dec 2026, 07:11:09 (timezone Asia/Shanghai) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
